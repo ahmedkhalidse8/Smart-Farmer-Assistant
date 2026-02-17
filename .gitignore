@@ -1,37 +1,46 @@
-# Byte-compiled / optimized / DLL files
+# =========================
+# Python compiled files
+# =========================
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environment
+# =========================
+# Virtual environments
+# =========================
 venv/
 .env/
 .env.*
 
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
 
-# PyTorch / Hugging Face cache
+# =========================
+# Model weights / checkpoints
+# =========================
+t5-agroqa-model/
+training/results/
 *.pt
 *.pth
-*.safetensors
-cache/
 *.ckpt
+*.bin
+*.safetensors
 
-# Data files
+# =========================
+# Dataset files
+# =========================
+training/AgroQAData.json
 *.csv
 
-# OS files
-.DS_Store
-Thumbs.db
-
-t5-agroqa-model/
-*.safetensors
-*.bin
-training/AgroQAData.json
-
+# =========================
 # Logs
+# =========================
 *.log
 
-# Results / outputs
-training/results/
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db

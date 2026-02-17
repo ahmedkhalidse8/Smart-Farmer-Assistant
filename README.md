@@ -96,3 +96,6 @@ No external API is used for answer generation.
 - **Saved as:** `.h5`
 - **Location:** `models/model_20240815-153554.h5`
 - **Purpose:** Crop classification from images
+
+
+Dataset not included due to size. Contact author if required.
