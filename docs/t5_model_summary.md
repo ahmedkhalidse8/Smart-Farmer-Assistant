@@ -1,25 +1,53 @@
 # T5 Model Summary
 
-## Model Architecture
-- **Name:** T5-small
-- **Type:** Text-to-Text Transfer Transformer
-- **Layers:** 6 encoder layers, 6 decoder layers
-- **Hidden size:** 512
-- **Attention heads:** 8
+## Architecture
 
-## Training
-- **Script:** `training/train_t5.py`
-- **Dataset:** `training/AgroQAData.json`
-- **Epochs:** As defined in the training script
-- **Loss:** CrossEntropyLoss
-- **Optimizer:** AdamW
+- Model: T5-small (fine-tuned)
+- Encoder layers: 6
+- Decoder layers: 6
+- Hidden size: 512
+- Attention heads: 8
+- Vocabulary size: 32,128
+
+---
+
+## Dataset
+
+- File: `training/AgroQAData.json`
+- Format: JSON
+- Structure:
+  {
+    "text": "crop name",
+    "question": "user question",
+    "answer": "correct answer"
+  }
+
+- Total examples: ~3,000
+
+---
+
+## Training Configuration
+
+- Script: `training/train_t5.py`
+- Optimizer: AdamW
+- Learning rate: 3e-4
+- Epochs: 1 (configurable)
+- Evaluation: ROUGE metric
+- Device: CPU (as used in training logs)
+
+---
 
 ## Output
-- Saved in `models/distilbert/` as:
-  - `model.safetensors` (weights)
-  - `tokenizer.json`, `vocab.txt` (tokenizer files)
-- Used in `app/demo.py` for inference.
 
-## Notes
-- Fine-tuned specifically on agricultural Q&A dataset.
-- Can be further trained or extended with more data.
+After training, the model is saved in:
+
+t5-agroqa-model/
+
+
+This folder contains:
+- model.safetensors
+- config.json
+- tokenizer files
+- training_args.bin
+
+The model is used in `app/demo.py` for local inference.
