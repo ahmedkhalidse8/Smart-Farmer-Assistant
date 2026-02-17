@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# PyTorch / Hugging Face cache
+*.pt
+*.pth
+*.safetensors
+cache/
+*.ckpt
+
+# Data files
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+t5-agroqa-model/
+*.safetensors
+*.bin
+training/AgroQAData.json
+
+# Logs
+*.log
+
+# Results / outputs
+training/results/
